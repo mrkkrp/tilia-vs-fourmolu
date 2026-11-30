@@ -1,0 +1,45 @@
+cabal-version: 2.4
+name: versus-oracle
+version: 0.1.0.0
+synopsis: The checks both formatters' outputs are judged by
+build-type: Simple
+
+common shared
+  default-language: GHC2021
+  default-extensions:
+    LambdaCase
+    OverloadedStrings
+
+  ghc-options: -O1 -Wall -threaded -rtsopts
+  build-depends:
+    base >=4.20 && <5,
+    bytestring,
+    containers,
+    directory,
+    filepath,
+    text,
+
+executable oracle
+  import: shared
+  hs-source-dirs: src
+  main-is: Oracle.hs
+  other-modules:
+    Versus.Cabal
+    Versus.Comments
+    Versus.Cpp
+    Versus.Flags
+    Versus.Program
+
+  build-depends:
+    Cabal-syntax,
+    aeson,
+    ghc-lib-parser ==9.14.1.20251220,
+    process,
+    syb,
+    tilia,
+
+executable tilia-targets
+  import: shared
+  hs-source-dirs: targets
+  main-is: Targets.hs
+  build-depends: tilia

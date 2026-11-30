@@ -1,0 +1,11 @@
+packages: .
+
+index-state: 2026-11-21T09:47:22Z
+
+source-repository-package
+  type: git
+  location: https://github.com/mrkkrp/tilia.git
+  tag: 64a6dc141162fb6238d13c147910f53bbca78428
+
+constraints:
+  zlib +bundled-c-zlib
