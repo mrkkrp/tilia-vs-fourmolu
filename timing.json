@@ -1,0 +1,21 @@
+{
+ "tilia inplace": {
+  "wall_h": 9.50043055555556,
+  "cpu_h": 10.627375000000011,
+  "drive_min": 111.86666666666666
+ },
+ "tilia check": {
+  "wall_h": 1.5556388888888846,
+  "cpu_h": 2.9408500000000015
+ },
+ "fourmolu inplace, one process per package": {
+  "wall_h": 2.030391666666665,
+  "cpu_h": 2.9374749999999996,
+  "drive_min": 10.083333333333334,
+  "files whose output differs from the per-file run": 47
+ },
+ "fourmolu inplace, one process per file": {
+  "wall_h": 6.698691642777778,
+  "drive_min": 53.483333333333334
+ }
+}
