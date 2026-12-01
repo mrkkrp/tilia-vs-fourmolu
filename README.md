@@ -1,7 +1,7 @@
 # Tilia against Fourmolu
 
 This repository runs two Haskell formatters, [Tilia][tilia] at commit
-`64a6dc14` and [Fourmolu][fourmolu] 0.21.0.0, over the same modules of
+`7c98751d` and [Fourmolu][fourmolu] 0.21.0.0, over the same modules of
 the same 5,000 Hackage packages, and judges what each writes with the same
 independent checks. It holds the machinery and the per-tool results, not
 the package sources or the formatted outputs: the scripts recreate those.
@@ -114,10 +114,10 @@ itself reported.
 ## Running it
 
 It takes GHC 9.10.3 and cabal-install 3.16 on `PATH`, Nix for Tilia's
-development shell, about 60 GB of disk, and about four hours on a 24-core
-machine with 16 jobs: Tilia's run took 112 minutes, 80 of them one
-package that ran out of time twice, Fourmolu's run one process per module
-53, its timing run 10, and the oracle about 25 for each formatter.
+development shell, about 60 GB of disk, and about two hours on a 24-core
+machine with 16 jobs: Tilia's run took 36 minutes, Fourmolu's run one
+process per module 53, its timing run 10, and the oracle about 3 for each
+formatter.
 
 ```console
 $ export VERSUS=/some/empty/directory
